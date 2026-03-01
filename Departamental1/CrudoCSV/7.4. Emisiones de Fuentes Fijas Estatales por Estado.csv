@@ -1,0 +1,328 @@
+﻿ Fuente de emisión , Estado , Categoría , Subcategoría ,   PM10 ,   PM2.5 ,   SO2 ,   CO ,   NOX ,   COV ,   NH3 
+ Fuentes Fijas , Aguascalientes , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 0.65 , 0.46 , 0.24 , 0.67 , 1.64 , 9.77 , 0.03 
+ Fuentes Fijas , Aguascalientes , Estatal , Alimentos y Bebidas , 13.63 , 7.29 , 383.63 , 21.82 , 58.38 , 1.88 , 1.16 
+ Fuentes Fijas , Aguascalientes , Estatal , Industria textil , 34.38 , 29.54 , 73.43 , 14.65 , 24.18 , 0.81 , 0.55 
+ Fuentes Fijas , Aguascalientes , Estatal , Manejo de desechos y remediación , 4.31 , 3.09 , 1.73 , 3.96 , 2.18 , 0.10 , 0.05 
+ Fuentes Fijas , Aguascalientes , Estatal , Metálico , 17.85 , 13.93 , 0.04 , 34.36 , 59.02 , 207.19 , 0.09 
+ Fuentes Fijas , Aguascalientes , Estatal , Mezclas químicas , 0.00 , 0.00 , -   , 0.02 , 0.03 , 0.22 , -   
+ Fuentes Fijas , Aguascalientes , Estatal , Minerales no metálicos , 124.79 , 85.83 , 234.72 , 28.46 , 95.98 , 29.28 , 0.83 
+ Fuentes Fijas , Aguascalientes , Estatal ," Muebles, colchones y persianas ", 0.02 , 0.01 , 0.07 , 0.16 , 0.41 , 0.00 , 0.01 
+ Fuentes Fijas , Aguascalientes , Estatal , Otras Industrias , 0.05 , 0.05 , 0.02 , 0.53 , 0.70 , 0.03 , 0.02 
+ Fuentes Fijas , Aguascalientes , Estatal , Papel y cartón  , 2.08 , 2.01 , 0.04 , 0.52 , 0.98 , 503.36 , 0.01 
+ Fuentes Fijas , Aguascalientes , Estatal , Plástico y hule , 3.77 , 2.67 , 2.29 , 8.78 , 2.70 , 14.54 , 0.04 
+ Fuentes Fijas , Baja California , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 144.64 , 80.67 , 0.94 , 71.33 , 53.46 ," 1,495.23 ", -   
+ Fuentes Fijas , Baja California , Estatal , Alimentos y Bebidas , 13.62 , 7.91 , 140.64 ," 1,172.23 "," 1,347.29 ", 123.30 , -   
+ Fuentes Fijas , Baja California , Estatal ," Cuero, piel y materiales sucedáneos ", 0.18 , 0.18 , -   , -   , -   , 0.00 , -   
+ Fuentes Fijas , Baja California , Estatal , Derivados del petróleo y carbón , 0.01 , 0.01 , -   , 233.34 , 0.82 , 210.19 , -   
+ Fuentes Fijas , Baja California , Estatal , Extracción/Beneficio minerales no metálicos , 333.47 , 167.51 , 254.62 , 8.04 , 263.45 , 37.87 , -   
+ Fuentes Fijas , Baja California , Estatal , Impresión , 3.78 , 2.72 , -   , 8.70 , 0.00 , 108.39 , -   
+ Fuentes Fijas , Baja California , Estatal , Industria de la madera , 199.78 , 124.75 , 0.35 , 150.80 , 6.21 ," 1,070.17 ", -   
+ Fuentes Fijas , Baja California , Estatal , Industria textil , 13.46 , 6.76 , 0.00 , 12.46 , 6.94 , 48.28 , -   
+ Fuentes Fijas , Baja California , Estatal , Manejo de desechos y remediación , 1.12 , 0.84 , 1.84 , 119.21 , 0.55 , 5.48 , -   
+ Fuentes Fijas , Baja California , Estatal , Metálico , 42.89 , 30.42 , 18.56 , 71.83 , 8.19 , 666.42 , -   
+ Fuentes Fijas , Baja California , Estatal , Mezclas químicas , 182.16 , 91.26 , 199.98 , 202.32 , 2.37 , 24.17 , -   
+ Fuentes Fijas , Baja California , Estatal , Minerales no metálicos , 336.38 , 238.08 , 28.84 ," 3,045.03 ", 360.43 , 395.82 , -   
+ Fuentes Fijas , Baja California , Estatal ," Muebles, colchones y persianas ", 0.27 , 0.27 , -   , -   , -   , 9.70 , -   
+ Fuentes Fijas , Baja California , Estatal , Otras Industrias , 2.90 , 2.90 , 0.16 , 11.50 , 3.09 , 259.32 , -   
+ Fuentes Fijas , Baja California , Estatal , Papel y cartón  , 7.73 , 6.49 , 7.32 , 7.89 , 6.95 , 26.62 , -   
+ Fuentes Fijas , Baja California , Estatal , Plástico y hule , 21.02 , 20.35 , 21.57 , 114.19 , 99.71 , 747.44 , -   
+ Fuentes Fijas , Baja California Sur , Estatal , Alimentos y Bebidas , 48.40 , 7.46 , 45.21 , 127.82 , 589.12 , 36.36 , 1.19 
+ Fuentes Fijas , Baja California Sur , Estatal , Plástico y hule , 0.04 , 0.01 , 0.25 , 0.22 , 0.89 , 0.01 , 0.04 
+ Fuentes Fijas , Campeche , Estatal , Alimentos y Bebidas ," 1,304.01 ", 708.37 , 0.01 , 465.90 , 591.53 , -   , -   
+ Fuentes Fijas , Campeche , Estatal , Extracción/Beneficio minerales no metálicos , 114.00 , 114.00 , 106.13 , 347.57 ," 1,605.63 ", 112.81 , -   
+ Fuentes Fijas , Campeche , Estatal , Industria textil , 2.63 , -   , 0.00 , 27.96 , 49.09 , -   , -   
+ Fuentes Fijas , Campeche , Estatal , Manejo de desechos y remediación , 1.01 , 1.01 , 0.00 , 10.75 , 18.88 , -   , -   
+ Fuentes Fijas , Campeche , Estatal , Mezclas químicas , 0.00 , 0.00 , 0.07 , 0.00 , 0.01 , -   , 0.00 
+ Fuentes Fijas , Campeche , Estatal , Minerales no metálicos , 3.83 , 0.05 , 0.00 , 40.09 , 70.38 , -   , -   
+ Fuentes Fijas , Campeche , Estatal , Otras Industrias , 8.54 , 1.41 , 21.61 , 69.35 , 164.44 , 0.76 , 3.04 
+ Fuentes Fijas , Chiapas , Estatal , Alimentos y Bebidas ," 4,752.35 "," 2,815.44 ", 169.93 ," 1,143.24 ", 717.86 , 621.61 , 0.45 
+ Fuentes Fijas , Chiapas , Estatal , Derivados del petróleo y carbón , 1.45 , 0.89 , 469.31 , 599.37 ," 1,789.58 ", 0.01 , 0.02 
+ Fuentes Fijas , Chiapas , Estatal , Extracción/Beneficio minerales no metálicos , 3.41 , 2.06 , 2.61 , 0.02 , 0.39 , 0.00 , 0.00 
+ Fuentes Fijas , Chiapas , Estatal , Otras Industrias , 13.49 , 1.45 , 12.62 , 16.97 , 12.54 , 1.98 , -   
+ Fuentes Fijas , Chiapas , Estatal , Papel y cartón  , 1.22 , 0.79 , 92.00 , 11.77 , 14.63 , 0.04 , 0.11 
+ Fuentes Fijas , Chiapas , Estatal , Plástico y hule , 2.98 , -   , 3.02 , 82.62 , -   , 162.32 , -   
+ Fuentes Fijas , Chihuahua , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 64.70 , 64.70 , 0.04 ," 12,605.90 ", 122.01 , 212.50 , -   
+ Fuentes Fijas , Chihuahua , Estatal , Alimentos y Bebidas , 8.29 , 8.29 , 8.27 ," 2,358.26 ", 280.63 , 5.03 , -   
+ Fuentes Fijas , Chihuahua , Estatal ," Cuero, piel y materiales sucedáneos ", 0.11 , 0.11 , -   , 0.07 , -   , -   , -   
+ Fuentes Fijas , Chihuahua , Estatal , Derivados del petróleo y carbón , -   , -   , 18.03 , 29.20 , 4.47 , -   , -   
+ Fuentes Fijas , Chihuahua , Estatal , Extracción/Beneficio minerales no metálicos , 10.69 , 6.47 , -   , -   , -   , -   , -   
+ Fuentes Fijas , Chihuahua , Estatal , Impresión , -   , -   , -   , 0.00 , -   , 0.25 , -   
+ Fuentes Fijas , Chihuahua , Estatal , Industria de la madera , 14.30 , 14.30 , 10.85 ," 1,878.38 ", 103.30 , 17.28 , -   
+ Fuentes Fijas , Chihuahua , Estatal , Industria textil , 13.97 , 12.46 , 0.81 , 474.78 , 0.36 , 0.95 , 0.01 
+ Fuentes Fijas , Chihuahua , Estatal , Manejo de desechos y remediación , 0.01 , 0.01 , 0.00 , 331.17 , 0.00 , 0.01 , -   
+ Fuentes Fijas , Chihuahua , Estatal , Metálico , 33.52 , 33.52 , 3.83 ," 2,900.61 "," 4,458.87 ", 312.51 , -   
+ Fuentes Fijas , Chihuahua , Estatal , Mezclas químicas , -   , -   , -   , 17.98 , -   , -   , -   
+ Fuentes Fijas , Chihuahua , Estatal , Minerales no metálicos , 124.93 , 75.65 , -   , 228.41 , 142.61 , 2.59 , -   
+ Fuentes Fijas , Chihuahua , Estatal , Papel y cartón  , 4.05 , 4.05 , 1.42 , 515.58 ," 3,759.04 ", 156.82 , -   
+ Fuentes Fijas , Chihuahua , Estatal , Plástico y hule , 10.85 , 10.85 , 0.00 , 851.31 ," 5,211.64 ", 116.16 , -   
+ Fuentes Fijas , Ciudad de México , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 1.15 , 0.95 , 0.19 , 3.13 , 5.23 , 42.21 , 0.02 
+ Fuentes Fijas , Ciudad de México , Estatal , Alimentos y Bebidas , 123.24 , 76.00 , 5.89 , 202.02 , 134.25 , 330.46 , 5.27 
+ Fuentes Fijas , Ciudad de México , Estatal ," Cuero, piel y materiales sucedáneos ", 0.31 , 0.30 , 0.00 , 0.01 , 0.02 , 2.56 , -   
+ Fuentes Fijas , Ciudad de México , Estatal , Derivados del petróleo y carbón , 4.23 , 0.79 , 0.54 , 53.83 , 7.35 , 0.65 , 0.11 
+ Fuentes Fijas , Ciudad de México , Estatal , Impresión , 5.28 , 4.93 , 0.74 , 43.97 , 13.40 ," 4,831.34 ", 0.13 
+ Fuentes Fijas , Ciudad de México , Estatal , Industria de la madera , 1.18 , 0.75 , 0.00 , 0.00 , 0.00 , 162.61 , 0.00 
+ Fuentes Fijas , Ciudad de México , Estatal , Industria textil , 6.57 , 6.25 , 1.02 , 22.09 , 29.15 , 349.87 , 0.52 
+ Fuentes Fijas , Ciudad de México , Estatal , Manejo de desechos y remediación , 0.00 , 0.00 , 0.00 , 0.00 , 0.01 , 0.26 , -   
+ Fuentes Fijas , Ciudad de México , Estatal , Metálico , 7.16 , 6.14 , 1.35 , 35.85 , 14.72 , 464.69 , 0.33 
+ Fuentes Fijas , Ciudad de México , Estatal , Mezclas químicas , 1.71 , 1.37 , 0.79 , 1.82 , 3.06 , 70.41 , 0.10 
+ Fuentes Fijas , Ciudad de México , Estatal , Minerales no metálicos , 236.60 , 165.06 , 0.10 , 2.49 , 3.96 , 23.80 , 0.01 
+ Fuentes Fijas , Ciudad de México , Estatal ," Muebles, colchones y persianas ", 8.91 , 8.42 , 0.04 , 2.97 , 4.52 , 177.49 , 0.04 
+ Fuentes Fijas , Ciudad de México , Estatal , Otras Industrias , 87.65 , 79.87 , 69.66 , 311.01 , 371.83 ," 1,059.28 ", 4.78 
+ Fuentes Fijas , Ciudad de México , Estatal , Papel y cartón  , 1.92 , 1.74 , 0.38 , 5.91 , 10.34 , 587.28 , 0.06 
+ Fuentes Fijas , Ciudad de México , Estatal , Plástico y hule , 9.89 , 9.12 , 0.75 , 8.29 , 13.13 , 496.48 , 0.21 
+ Fuentes Fijas , Coahuila de Zaragoza , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 6.86 , 5.40 , 0.10 , 13.58 , 16.16 , 61.82 , 0.52 
+ Fuentes Fijas , Coahuila de Zaragoza , Estatal , Alimentos y Bebidas , 21.78 , 20.73 , 100.28 , 242.72 , 593.00 , 26.73 , 7.53 
+ Fuentes Fijas , Coahuila de Zaragoza , Estatal , Extracción/Beneficio minerales no metálicos , 9.53 , 3.89 , 359.94 , 16.44 , 95.35 , 4.20 , 0.48 
+ Fuentes Fijas , Coahuila de Zaragoza , Estatal , Industria textil , 5.84 , 5.13 , 0.26 , 37.36 , 46.08 , 2.43 , 1.41 
+ Fuentes Fijas , Coahuila de Zaragoza , Estatal , Manejo de desechos y remediación , 0.19 , 0.05 , 1.05 , 0.92 , 3.74 , 0.04 , 0.15 
+ Fuentes Fijas , Coahuila de Zaragoza , Estatal , Metálico , 88.96 , 76.68 , 0.37 , 62.34 , 202.82 , 127.16 , 1.36 
+ Fuentes Fijas , Coahuila de Zaragoza , Estatal , Minerales no metálicos , 33.79 , 24.71 , 14.25 , 29.03 , 35.82 , 1.90 , 1.13 
+ Fuentes Fijas , Coahuila de Zaragoza , Estatal , Papel y cartón  , 0.03 , 0.02 , 0.08 , 0.07 , 0.54 , 0.00 , 0.01 
+ Fuentes Fijas , Coahuila de Zaragoza , Estatal , Plástico y hule , 5.43 , 4.18 , 0.25 , 5.86 , 8.99 , 19.39 , 0.24 
+ Fuentes Fijas , Colima , Estatal , Alimentos y Bebidas ," 2,621.24 "," 1,496.31 ", 620.00 , 449.01 , 319.70 , 0.25 , 0.99 
+ Fuentes Fijas , Colima , Estatal , Extracción/Beneficio minerales no metálicos , 3.66 , 1.81 , 0.05 , 0.05 , 0.18 , 0.00 , 0.01 
+ Fuentes Fijas , Colima , Estatal , Manejo de desechos y remediación , 0.08 , 0.08 , -   , 0.01 , 0.04 , 0.00 , -   
+ Fuentes Fijas , Colima , Estatal , Minerales no metálicos , 13.18 , 7.68 , -   , -   , -   , -   , -   
+ Fuentes Fijas , Colima , Estatal , Plástico y hule , -   , -   , -   , -   , -   , 0.02 , -   
+ Fuentes Fijas , Durango , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 1.20 , 1.17 , 0.03 , 3.75 , 4.46 , 0.25 , 0.14 
+ Fuentes Fijas , Durango , Estatal , Alimentos y Bebidas , 16.82 , 6.84 , 0.39 , 31.44 , 40.38 , 2.03 , 1.20 
+ Fuentes Fijas , Durango , Estatal , Extracción/Beneficio minerales no metálicos , 133.74 , 1.97 , -   , 0.00 , 0.00 , -   , -   
+ Fuentes Fijas , Durango , Estatal , Industria de la madera , 564.73 , 437.80 , 31.47 , 534.30 , 264.05 ," 1,342.44 ", 1.40 
+ Fuentes Fijas , Durango , Estatal , Industria textil , 0.16 , 0.16 , 0.01 , 1.81 , 2.16 , 0.12 , 0.07 
+ Fuentes Fijas , Durango , Estatal , Manejo de desechos y remediación , 0.03 , 0.03 , 0.00 , 0.34 , 0.40 , 0.02 , 0.01 
+ Fuentes Fijas , Durango , Estatal , Metálico , 0.02 , 0.02 , 0.00 , 0.20 , 0.33 , 0.00 , 0.00 
+ Fuentes Fijas , Durango , Estatal , Otras Industrias , 0.01 , 0.01 , 0.00 , 0.11 , 0.18 , 0.00 , 0.00 
+ Fuentes Fijas , Durango , Estatal , Papel y cartón  , 0.16 , 0.13 , 0.00 , 0.11 , 0.13 , 0.01 , 0.00 
+ Fuentes Fijas , Durango , Estatal , Plástico y hule , 7.67 , 7.67 , 0.01 , 81.48 , 142.75 , 0.04 , 0.02 
+ Fuentes Fijas , Guanajuato , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 8.94 , 6.28 , 0.03 , 0.94 , 1.89 , 304.28 , 0.01 
+ Fuentes Fijas , Guanajuato , Estatal , Alimentos y Bebidas , 54.19 , 39.32 , 524.23 , 119.79 , 302.54 , 7.78 , 4.98 
+ Fuentes Fijas , Guanajuato , Estatal ," Cuero, piel y materiales sucedáneos ", 87.81 , 4.63 , 33.36 , 857.40 ," 1,479.10 ", 204.82 , 0.03 
+ Fuentes Fijas , Guanajuato , Estatal , Derivados del petróleo y carbón , 4.62 , 3.03 , 175.55 , 3.48 , 22.78 , 0.37 , 0.33 
+ Fuentes Fijas , Guanajuato , Estatal , Extracción/Beneficio minerales no metálicos , 0.67 , 0.47 , -   , 0.06 , 0.15 , 0.00 , 0.00 
+ Fuentes Fijas , Guanajuato , Estatal , Impresión , 0.00 , 0.00 , -   , 0.01 , 0.01 , -   , -   
+ Fuentes Fijas , Guanajuato , Estatal , Industria de la madera , 0.00 , 0.00 , 0.00 , 0.01 , 0.03 , 0.00 , 0.00 
+ Fuentes Fijas , Guanajuato , Estatal , Industria textil , 10.20 , 6.65 , 90.12 , 15.88 , 24.52 , 172.31 , 0.65 
+ Fuentes Fijas , Guanajuato , Estatal , Metálico , 8.11 , 5.65 , 0.09 , 3.07 , 5.54 , 166.45 , 0.01 
+ Fuentes Fijas , Guanajuato , Estatal , Mezclas químicas , 1.98 , 1.89 , 0.14 , 14.59 , 26.05 , 3.31 , 0.70 
+ Fuentes Fijas , Guanajuato , Estatal , Minerales no metálicos , 52.83 , 38.91 , 0.99 , 79.35 , 102.67 , 5.16 , 2.93 
+ Fuentes Fijas , Guanajuato , Estatal , Otras Industrias , 4.74 , 2.25 , 0.94 , 4.51 , 14.57 , 0.89 , 0.09 
+ Fuentes Fijas , Guanajuato , Estatal , Papel y cartón  , 0.29 , 0.22 , 1.08 , 1.12 , 3.47 , 6.63 , 0.08 
+ Fuentes Fijas , Guanajuato , Estatal , Plástico y hule , 9.09 , 6.26 , 0.21 , 1.32 , 5.29 , 100.38 , 0.01 
+ Fuentes Fijas , Guerrero , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 0.05 , 0.05 , 0.02 , 0.53 , 0.70 , 0.03 , 0.02 
+ Fuentes Fijas , Guerrero , Estatal , Alimentos y Bebidas , 0.99 , 0.79 , 1.51 , 8.57 , 17.67 , 0.53 , 0.44 
+ Fuentes Fijas , Guerrero , Estatal , Impresión , 0.05 , 0.05 , 0.02 , 0.53 , 0.70 , 0.03 , 0.02 
+ Fuentes Fijas , Guerrero , Estatal , Industria textil , 0.48 , 0.46 , 0.22 , 5.14 , 6.76 , 0.31 , 0.21 
+ Fuentes Fijas , Guerrero , Estatal , Manejo de desechos y remediación , 0.00 , 0.00 , 0.01 , 0.01 , 0.04 , 0.00 , 0.00 
+ Fuentes Fijas , Guerrero , Estatal , Metálico , 0.22 , 0.21 , 0.10 , 2.31 , 3.04 , 0.14 , 0.09 
+ Fuentes Fijas , Guerrero , Estatal , Mezclas químicas , 0.05 , 0.05 , 0.02 , 0.53 , 0.70 , 0.03 , 0.02 
+ Fuentes Fijas , Guerrero , Estatal , Minerales no metálicos , 0.27 , 0.25 , 0.12 , 2.83 , 3.73 , 0.17 , 0.11 
+ Fuentes Fijas , Guerrero , Estatal , Plástico y hule , 0.17 , 0.16 , 0.08 , 1.77 , 2.33 , 0.11 , 0.07 
+ Fuentes Fijas , Hidalgo , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 0.06 , 0.06 , -   , -   , -   , 1.01 , -   
+ Fuentes Fijas , Hidalgo , Estatal , Alimentos y Bebidas , 29.20 , 18.62 , 100.61 , 40.09 , 100.30 , 3.51 , 1.24 
+ Fuentes Fijas , Hidalgo , Estatal , Derivados del petróleo y carbón , 1.37 , 0.73 , 1.83 , 2.90 , 9.18 , 0.24 , 0.27 
+ Fuentes Fijas , Hidalgo , Estatal , Extracción/Beneficio minerales no metálicos , 674.47 , 104.67 , 0.00 , 0.00 , 0.02 , 0.00 , -   
+ Fuentes Fijas , Hidalgo , Estatal , Industria de la madera , 8.68 , 7.06 , -   , 0.00 , 0.00 , 45.34 , -   
+ Fuentes Fijas , Hidalgo , Estatal , Industria textil , 35.03 , 23.88 , 545.57 , 31.24 , 95.54 , 2.73 , 1.70 
+ Fuentes Fijas , Hidalgo , Estatal , Manejo de desechos y remediación , 0.01 , -   , 0.01 , 0.03 , 0.15 , 0.01 , -   
+ Fuentes Fijas , Hidalgo , Estatal , Metálico , 0.32 , 0.32 , -   , 1.06 , 1.85 , 21.52 , -   
+ Fuentes Fijas , Hidalgo , Estatal , Mezclas químicas , 1.19 , 0.87 , 0.01 , 1.04 , 1.26 , 15.25 , 0.04 
+ Fuentes Fijas , Hidalgo , Estatal , Minerales no metálicos , 22.69 , 13.84 , 0.05 , 6.50 , 7.75 , 51.59 , 0.25 
+ Fuentes Fijas , Hidalgo , Estatal , Papel y cartón  , 0.19 , 0.16 , 0.01 , 0.28 , 1.59 , -   , -   
+ Fuentes Fijas , Hidalgo , Estatal , Plástico y hule , 0.25 , 0.17 , 0.02 , 0.10 , 0.22 , 0.01 , 0.00 
+ Fuentes Fijas , Jalisco , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 3.81 , 2.79 , 0.27 , 4.03 , 6.59 , 60.21 , 0.10 
+ Fuentes Fijas , Jalisco , Estatal , Alimentos y Bebidas ," 11,551.44 "," 6,630.21 "," 8,350.20 "," 2,284.11 "," 2,566.04 ", 67.80 , 24.38 
+ Fuentes Fijas , Jalisco , Estatal , Almacenamiento de combustibles , 0.64 , 0.41 , 11.41 , 0.12 , 1.16 , 0.01 , 0.02 
+ Fuentes Fijas , Jalisco , Estatal ," Cuero, piel y materiales sucedáneos ", 2.19 , 1.54 , 11.75 , 1.24 , 2.92 , 110.61 , 0.05 
+ Fuentes Fijas , Jalisco , Estatal , Derivados del petróleo y carbón , 64.28 , 38.65 , 6.17 , 3.14 , 12.67 , 0.13 , 0.50 
+ Fuentes Fijas , Jalisco , Estatal , Extracción/Beneficio minerales no metálicos , 0.03 , 0.02 , 0.12 , 0.22 , 0.61 , 0.00 , 0.02 
+ Fuentes Fijas , Jalisco , Estatal , Impresión , 0.00 , 0.00 , 0.00 , 0.02 , 0.02 , 149.04 , 0.00 
+ Fuentes Fijas , Jalisco , Estatal , Industria de la madera , 8.99 , 7.45 , 8.81 , 0.45 , 1.96 , 238.49 , 0.05 
+ Fuentes Fijas , Jalisco , Estatal , Industria textil , 6.31 , 4.10 , 109.64 , 2.86 , 14.90 , 0.09 , 0.26 
+ Fuentes Fijas , Jalisco , Estatal , Manejo de desechos y remediación , 0.09 , 0.09 , 0.00 , 0.93 , 1.64 , 0.00 , 0.00 
+ Fuentes Fijas , Jalisco , Estatal , Metálico , 11.12 , 8.14 , 0.28 , 10.92 , 15.81 , 382.60 , 0.32 
+ Fuentes Fijas , Jalisco , Estatal , Mezclas químicas , 0.43 , 0.29 , 3.70 , 2.30 , 3.42 , 3.44 , 0.06 
+ Fuentes Fijas , Jalisco , Estatal , Minerales no metálicos , 33.38 , 20.40 , 126.55 , 4.60 , 15.75 , 15.76 , 0.15 
+ Fuentes Fijas , Jalisco , Estatal ," Muebles, colchones y persianas ", 0.02 , 0.02 , -   , 0.19 , 0.33 , 0.00 , 0.00 
+ Fuentes Fijas , Jalisco , Estatal , Papel y cartón  , 13.96 , 9.80 , 212.97 , 25.18 , 48.27 , 34.81 , 1.20 
+ Fuentes Fijas , Jalisco , Estatal , Plástico y hule , 60.95 , 36.28 , 206.09 , 8.11 , 29.59 , 706.82 , 0.52 
+ Fuentes Fijas , México , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 13.66 , 10.28 , 1.29 , 26.74 , 51.86 , 226.42 , 0.23 
+ Fuentes Fijas , México , Estatal , Alimentos y Bebidas , 301.77 , 126.64 , 20.91 , 652.41 , 827.07 , 262.11 , 15.87 
+ Fuentes Fijas , México , Estatal ," Cuero, piel y materiales sucedáneos ", 0.99 , 0.98 , 0.74 , 88.91 , 36.20 , 0.75 , 0.42 
+ Fuentes Fijas , México , Estatal , Derivados del petróleo y carbón , 14.35 , 11.76 , 8.12 , 138.89 , 73.29 , 1.95 , 1.59 
+ Fuentes Fijas , México , Estatal , Impresión , 18.39 , 13.29 , 0.55 , 42.41 , 34.38 ," 2,664.71 ", 0.19 
+ Fuentes Fijas , México , Estatal , Industria de la madera , 34.47 , 24.65 , 0.35 , 12.27 , 16.59 , 299.24 , 0.11 
+ Fuentes Fijas , México , Estatal , Industria textil , 170.82 , 126.27 , 7.64 , 601.08 , 630.93 , 361.58 , 8.23 
+ Fuentes Fijas , México , Estatal , Manejo de desechos y remediación , 15.94 , 11.37 , 1.05 , 44.70 , 21.54 , 0.37 , 0.28 
+ Fuentes Fijas , México , Estatal , Metálico , 118.88 , 87.14 , 6.47 , 285.23 , 264.92 , 634.03 , 4.47 
+ Fuentes Fijas , México , Estatal , Mezclas químicas , 10.94 , 5.97 , 1.00 , 73.00 , 45.93 , 206.76 , 0.41 
+ Fuentes Fijas , México , Estatal , Minerales no metálicos , 48.13 , 33.44 , 1.56 , 102.35 , 89.62 , 32.16 , 1.25 
+ Fuentes Fijas , México , Estatal ," Muebles, colchones y persianas ", 3.64 , 2.67 , 0.12 , 8.59 , 10.12 , 502.95 , 0.03 
+ Fuentes Fijas , México , Estatal , Otras Industrias , 5.72 , 4.06 , 0.56 , 6.49 , 7.46 , 12.18 , 0.11 
+ Fuentes Fijas , México , Estatal , Papel y cartón  , 49.78 , 40.03 , 1.46 , 83.88 , 49.45 , 994.04 , 0.62 
+ Fuentes Fijas , México , Estatal , Plástico y hule , 109.75 , 90.21 , 6.37 , 682.33 , 751.65 ," 1,319.94 ", 18.41 
+ Fuentes Fijas , Michoacán de Ocampo , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 0.00 , 0.00 , 0.00 , 0.01 , 0.05 , 0.00 , -   
+ Fuentes Fijas , Michoacán de Ocampo , Estatal , Alimentos y Bebidas ," 2,840.67 "," 1,611.66 "," 1,713.17 ", 457.72 , 439.46 , 2.20 , 2.89 
+ Fuentes Fijas , Michoacán de Ocampo , Estatal , Almacenamiento de combustibles , 0.12 , 0.08 , 1.07 , 0.02 , 0.18 , 0.00 , 0.00 
+ Fuentes Fijas , Michoacán de Ocampo , Estatal , Derivados del petróleo y carbón , 2.29 , 1.90 , 0.11 , 0.10 , 0.40 , 0.00 , 0.02 
+ Fuentes Fijas , Michoacán de Ocampo , Estatal , Extracción/Beneficio minerales no metálicos , 0.00 , 0.00 , 0.00 , 0.00 , 0.00 , 0.00 , -   
+ Fuentes Fijas , Michoacán de Ocampo , Estatal , Industria de la madera , 80.32 , 67.66 , 5.21 , 121.52 , 67.99 , 4.15 , 0.35 
+ Fuentes Fijas , Michoacán de Ocampo , Estatal , Manejo de desechos y remediación , 0.24 , 0.13 , 3.59 , 0.33 , 1.52 , 0.01 , 0.05 
+ Fuentes Fijas , Michoacán de Ocampo , Estatal , Metálico , 0.00 , 0.00 , 0.00 , 0.02 , 0.11 , 0.94 , -   
+ Fuentes Fijas , Michoacán de Ocampo , Estatal , Mezclas químicas , 0.00 , 0.00 , 0.02 , 0.03 , 0.12 , 0.00 , 0.00 
+ Fuentes Fijas , Michoacán de Ocampo , Estatal , Minerales no metálicos , 14.24 , 10.44 , 12.41 , 0.34 , 5.35 , 0.03 , 0.01 
+ Fuentes Fijas , Michoacán de Ocampo , Estatal , Papel y cartón  , 0.03 , 0.02 , 0.09 , 0.16 , 0.67 , 0.01 , 0.01 
+ Fuentes Fijas , Michoacán de Ocampo , Estatal , Plástico y hule , 25.85 , 18.15 , 103.84 , 4.91 , 18.50 , 4.80 , 0.36 
+ Fuentes Fijas , Morelos , Estatal , Alimentos y Bebidas ," 2,730.08 "," 1,557.26 ", 48.20 , 910.54 , 149.52 , 0.05 , 0.14 
+ Fuentes Fijas , Morelos , Estatal , Derivados del petróleo y carbón , 0.37 , 0.22 , 0.05 , 0.05 , 0.19 , 0.00 , 0.01 
+ Fuentes Fijas , Morelos , Estatal , Industria textil , 1.21 , 1.19 , 0.09 , 12.74 , 15.17 , 0.83 , 0.49 
+ Fuentes Fijas , Morelos , Estatal , Metálico , 1.88 , 1.36 , 0.01 , 0.94 , 1.12 , 185.82 , 0.04 
+ Fuentes Fijas , Morelos , Estatal , Mezclas químicas , 0.01 , 0.01 , -   , 0.11 , 0.19 , 2.16 , -   
+ Fuentes Fijas , Morelos , Estatal , Minerales no metálicos , 10.04 , 5.39 , -   , -   , -   , -   , -   
+ Fuentes Fijas , Morelos , Estatal , Otras Industrias , 0.02 , 0.01 , 0.01 , 0.17 , 0.26 , 0.02 , 0.01 
+ Fuentes Fijas , Morelos , Estatal , Plástico y hule , 0.22 , 0.22 , -   , 0.04 , 0.07 , 0.28 , -   
+ Fuentes Fijas , Nayarit , Estatal , Alimentos y Bebidas ," 1,351.34 ", 771.53 , 103.39 , 223.64 , 144.32 , 0.02 , 0.06 
+ Fuentes Fijas , Nayarit , Estatal , Derivados del petróleo y carbón , 45.88 , 18.14 , 4.29 , 0.45 , 1.16 , 0.21 , 0.03 
+ Fuentes Fijas , Nayarit , Estatal , Manejo de desechos y remediación , 0.09 , 0.09 , -   , 0.97 , 1.72 , -   , -   
+ Fuentes Fijas , Nayarit , Estatal , Otras Industrias , 2.82 , 2.82 , -   , 31.44 , 52.67 , -   , -   
+ Fuentes Fijas , Nuevo León , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 143.15 , 116.30 , 2.72 , 47.21 , 66.19 , 840.34 , 1.81 
+ Fuentes Fijas , Nuevo León , Estatal , Alimentos y Bebidas , 101.78 , 47.52 , 456.54 , 147.20 , 235.59 , 12.98 , 5.51 
+ Fuentes Fijas , Nuevo León , Estatal , Almacenamiento de combustibles , 0.00 , 0.00 , 0.00 , 0.00 , 0.00 , 0.61 , 0.00 
+ Fuentes Fijas , Nuevo León , Estatal ," Cuero, piel y materiales sucedáneos ", 15.48 , 10.92 , 21.38 , 0.48 , 2.50 , 0.02 , 0.03 
+ Fuentes Fijas , Nuevo León , Estatal , Derivados del petróleo y carbón , 3.27 , 1.39 , 0.68 , 4.93 , 6.50 , 1.77 , 0.05 
+ Fuentes Fijas , Nuevo León , Estatal , Extracción/Beneficio minerales no metálicos ," 2,129.28 "," 1,257.44 ", 338.88 , 54.94 , 153.36 , 3.38 , 2.46 
+ Fuentes Fijas , Nuevo León , Estatal , Impresión , 0.09 , 0.08 , 0.01 , 0.05 , 0.11 , 147.59 , 0.00 
+ Fuentes Fijas , Nuevo León , Estatal , Industria de la madera , 1.34 , 0.96 , 0.05 , 0.36 , 0.73 , 2.14 , 0.01 
+ Fuentes Fijas , Nuevo León , Estatal , Industria textil , 1.43 , 1.09 , 0.06 , 6.64 , 8.34 , 1.18 , 0.25 
+ Fuentes Fijas , Nuevo León , Estatal , Manejo de desechos y remediación , 0.83 , 0.59 , 0.51 , 1.12 , 4.37 , 61.85 , 0.08 
+ Fuentes Fijas , Nuevo León , Estatal , Metálico , 96.23 , 77.31 , 5.92 , 195.71 , 249.38 , 994.56 , 7.56 
+ Fuentes Fijas , Nuevo León , Estatal , Mezclas químicas , 26.04 , 14.63 , 0.18 , 61.28 , 7.47 , 923.69 , 0.23 
+ Fuentes Fijas , Nuevo León , Estatal , Minerales no metálicos , 921.49 , 580.23 , 53.11 , 331.79 , 411.13 , 109.31 , 11.70 
+ Fuentes Fijas , Nuevo León , Estatal ," Muebles, colchones y persianas ", 0.08 , 0.06 , 0.00 , 0.19 , 0.24 , 0.01 , 0.01 
+ Fuentes Fijas , Nuevo León , Estatal , Otras Industrias , 13.05 , 9.36 , 0.10 , 4.41 , 5.49 , 8.92 , 0.97 
+ Fuentes Fijas , Nuevo León , Estatal , Papel y cartón  , 27.95 , 21.44 , 0.08 , 9.37 , 11.83 ," 1,108.17 ", 0.32 
+ Fuentes Fijas , Nuevo León , Estatal , Plástico y hule , 57.11 , 34.81 , 0.34 , 32.12 , 41.81 , 942.34 , 1.03 
+ Fuentes Fijas , Oaxaca , Estatal , Alimentos y Bebidas ," 3,372.94 "," 1,929.60 ", 64.62 ," 1,733.88 "," 1,499.78 ", 5.42 , 4.47 
+ Fuentes Fijas , Oaxaca , Estatal , Derivados del petróleo y carbón , 0.03 , 0.01 , 0.14 , 0.13 , 0.50 , 0.01 , 0.02 
+ Fuentes Fijas , Oaxaca , Estatal , Industria de la madera , 0.63 , 0.57 , 0.15 , 9.45 , 1.67 , 0.00 , 0.01 
+ Fuentes Fijas , Oaxaca , Estatal , Industria textil , 0.01 , 0.01 , 0.04 , 0.10 , 0.25 , 0.00 , 0.01 
+ Fuentes Fijas , Oaxaca , Estatal , Manejo de desechos y remediación , 0.03 , 0.01 , 0.00 , 0.00 , 0.01 , 0.00 , -   
+ Fuentes Fijas , Oaxaca , Estatal , Metálico , 0.01 , 0.00 , 0.02 , 0.05 , 0.12 , 0.00 , 0.00 
+ Fuentes Fijas , Oaxaca , Estatal , Mezclas químicas , 0.02 , 0.02 , -   , 0.23 , 0.40 , -   , -   
+ Fuentes Fijas , Oaxaca , Estatal , Minerales no metálicos , 1.92 , 1.33 , 0.05 , 0.11 , 0.29 , 0.00 , 0.01 
+ Fuentes Fijas , Oaxaca , Estatal ," Muebles, colchones y persianas ", 0.01 , 0.01 , 0.04 , 0.10 , 0.25 , 0.00 , 0.01 
+ Fuentes Fijas , Oaxaca , Estatal , Otras Industrias , 0.01 , 0.01 , 0.04 , 0.10 , 0.25 , 0.00 , 0.01 
+ Fuentes Fijas , Oaxaca , Estatal , Papel y cartón  , 0.04 , 0.03 , 0.13 , 0.32 , 0.83 , 0.01 , 0.02 
+ Fuentes Fijas , Oaxaca , Estatal , Plástico y hule , 0.03 , 0.02 , 0.08 , 0.21 , 0.54 , 0.00 , 0.01 
+ Fuentes Fijas , Puebla , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 0.04 , 0.04 , 0.00 , 0.46 , 0.55 , 0.03 , 0.02 
+ Fuentes Fijas , Puebla , Estatal , Alimentos y Bebidas ," 2,416.13 "," 1,386.16 "," 1,940.66 ", 427.07 , 454.55 , 4.21 , 4.14 
+ Fuentes Fijas , Puebla , Estatal , Almacenamiento de combustibles , 0.57 , 0.37 , 10.32 , 0.09 , 0.95 , 0.00 , 0.01 
+ Fuentes Fijas , Puebla , Estatal , Derivados del petróleo y carbón , 19.36 , 15.33 , 1.06 , 1.05 , 4.43 , 0.05 , 0.15 
+ Fuentes Fijas , Puebla , Estatal , Extracción/Beneficio minerales no metálicos , 0.00 , 0.00 , -   , 0.01 , 0.07 , 0.00 , -   
+ Fuentes Fijas , Puebla , Estatal , Industria de la madera , 0.01 , 0.01 , -   , 0.03 , 0.19 , 0.00 , -   
+ Fuentes Fijas , Puebla , Estatal , Industria textil , 77.12 , 53.61 , 787.77 , 77.97 , 201.65 , 5.21 , 3.73 
+ Fuentes Fijas , Puebla , Estatal , Manejo de desechos y remediación , 0.04 , 0.04 , -   , 0.23 , 1.38 , 0.02 , -   
+ Fuentes Fijas , Puebla , Estatal , Metálico , 23.54 , 18.52 , 0.38 , 8.09 , 20.20 , 17.02 , 0.27 
+ Fuentes Fijas , Puebla , Estatal , Mezclas químicas , 0.02 , 0.01 , 0.07 , 0.13 , 0.41 , 0.01 , 0.01 
+ Fuentes Fijas , Puebla , Estatal , Minerales no metálicos , 0.52 , 0.34 , -   , 0.01 , 0.04 , 0.00 , -   
+ Fuentes Fijas , Puebla , Estatal , Papel y cartón  , 0.10 , 0.05 , 0.34 , 0.53 , 2.52 , 0.03 , 0.05 
+ Fuentes Fijas , Puebla , Estatal , Plástico y hule , 10.55 , 7.61 , 86.18 , 16.24 , 27.25 , 104.14 , 0.70 
+ Fuentes Fijas , Querétaro , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 79.20 , 18.32 , 10.56 , 625.40 , 966.76 , 119.27 , 2.93 
+ Fuentes Fijas , Querétaro , Estatal , Alimentos y Bebidas , 302.74 , 78.20 , 169.74 , 158.43 , 171.09 , 19.64 , 5.49 
+ Fuentes Fijas , Querétaro , Estatal , Extracción/Beneficio minerales no metálicos , 0.08 , 0.06 , 0.11 , 6.28 , 1.58 , 0.04 , 0.04 
+ Fuentes Fijas , Querétaro , Estatal , Impresión , 0.88 , 0.85 , 0.05 , 25.53 , 24.97 , 854.42 , 0.12 
+ Fuentes Fijas , Querétaro , Estatal , Industria textil , 8.07 , 7.67 , 0.53 , 36.47 , 43.48 , 25.27 , 2.82 
+ Fuentes Fijas , Querétaro , Estatal , Manejo de desechos y remediación , 0.00 , -   , -   , 0.00 , 0.00 , -   , 0.00 
+ Fuentes Fijas , Querétaro , Estatal , Metálico , 6.91 , 4.01 , 2.83 , 18.40 , 13.79 , 58.20 , 0.42 
+ Fuentes Fijas , Querétaro , Estatal , Mezclas químicas , 0.06 , 0.06 , 0.01 , 3.60 , 0.79 , 35.62 , 0.03 
+ Fuentes Fijas , Querétaro , Estatal , Minerales no metálicos , 10.51 , 7.34 , 2.65 , 28.04 , 51.64 , 4.53 , 1.07 
+ Fuentes Fijas , Querétaro , Estatal , Otras Industrias , 0.00 , -   , -   , 0.04 , 0.02 , -   , -   
+ Fuentes Fijas , Querétaro , Estatal , Papel y cartón  , 3.68 , 2.30 , 1.71 , 1.69 , 2.01 , 12.89 , 0.06 
+ Fuentes Fijas , Querétaro , Estatal , Plástico y hule , 12.14 , 6.04 , 1.42 , 4.75 , 0.34 , 677.09 , 0.14 
+ Fuentes Fijas , Quintana Roo , Estatal , Alimentos y Bebidas ," 2,266.82 "," 1,293.73 ", 26.58 , 0.98 , 225.51 , 9.83 , 0.16 
+ Fuentes Fijas , Quintana Roo , Estatal , Minerales no metálicos , 41.26 , 35.92 , 20.97 , 68.32 , 317.07 , 20.98 , -   
+ Fuentes Fijas , San Luis Potosí , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 8.88 , 8.88 , 0.17 , 95.19 , 154.50 , 1.46 , 0.85 
+ Fuentes Fijas , San Luis Potosí , Estatal , Alimentos y Bebidas ," 9,259.16 "," 5,281.12 ", 266.55 ," 1,712.37 "," 1,283.70 ", 1.13 , 1.12 
+ Fuentes Fijas , San Luis Potosí , Estatal , Derivados del petróleo y carbón , 0.06 , 0.02 , 0.36 , 0.31 , 1.26 , 0.01 , 0.05 
+ Fuentes Fijas , San Luis Potosí , Estatal , Extracción/Beneficio minerales no metálicos , 0.46 , 0.12 , 2.63 , 2.32 , 9.27 , 0.09 , 0.37 
+ Fuentes Fijas , San Luis Potosí , Estatal , Impresión , 0.66 , 0.57 , 17.93 , 4.64 , 7.82 , 621.40 , 0.20 
+ Fuentes Fijas , San Luis Potosí , Estatal , Industria textil , 0.18 , 0.18 , 0.01 , 1.98 , 2.35 , 0.13 , 0.08 
+ Fuentes Fijas , San Luis Potosí , Estatal , Manejo de desechos y remediación , 0.01 , 0.01 , -   , 0.08 , 0.15 , -   , -   
+ Fuentes Fijas , San Luis Potosí , Estatal , Metálico , 7.00 , 7.00 , 0.03 , 74.48 , 129.02 , 0.20 , 0.12 
+ Fuentes Fijas , San Luis Potosí , Estatal , Mezclas químicas , 0.53 , 0.53 , 0.04 , 5.89 , 7.01 , 0.39 , 0.23 
+ Fuentes Fijas , San Luis Potosí , Estatal , Minerales no metálicos , 0.01 , 0.01 , 0.00 , 0.06 , 0.07 , 0.00 , 0.00 
+ Fuentes Fijas , San Luis Potosí , Estatal , Otras Industrias , 10.80 , 2.70 , 61.34 , 54.00 , 216.00 , 2.16 , 8.64 
+ Fuentes Fijas , San Luis Potosí , Estatal , Plástico y hule , 1.77 , 1.77 , 0.03 , 18.95 , 31.24 , 0.23 , 0.14 
+ Fuentes Fijas , Sinaloa , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 0.00 , 0.00 , 0.00 , 0.00 , 0.02 , 0.00 , 0.00 
+ Fuentes Fijas , Sinaloa , Estatal , Alimentos y Bebidas , 879.45 , 517.47 ," 6,400.99 ", 140.42 , 675.56 , 19.13 , 9.72 
+ Fuentes Fijas , Sinaloa , Estatal , Metálico , 0.10 , 0.08 , 0.19 , 0.69 , 2.47 , 0.03 , 0.03 
+ Fuentes Fijas , Sinaloa , Estatal , Papel y cartón  , 0.01 , 0.01 , 0.05 , 0.11 , 0.29 , 0.00 , 0.01 
+ Fuentes Fijas , Sonora , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 6.94 , 4.95 , 1.01 , 5.06 , 11.44 , 60.58 , 0.16 
+ Fuentes Fijas , Sonora , Estatal , Alimentos y Bebidas , 58.10 , 29.44 , 601.69 , 15.64 , 74.14 , 0.61 , 1.03 
+ Fuentes Fijas , Sonora , Estatal ," Cuero, piel y materiales sucedáneos ", -   , -   , -   , -   , -   , 0.11 , -   
+ Fuentes Fijas , Sonora , Estatal , Derivados del petróleo y carbón , 4.53 , 1.02 , 0.52 , 0.06 , 0.26 , 0.00 , 0.01 
+ Fuentes Fijas , Sonora , Estatal , Extracción/Beneficio minerales no metálicos , 3.15 , 0.97 , 1.46 , 4.77 , 22.15 , 1.43 , -   
+ Fuentes Fijas , Sonora , Estatal , Industria de la madera , 0.02 , 0.02 , 0.07 , 0.20 , 0.48 , 0.57 , 0.01 
+ Fuentes Fijas , Sonora , Estatal , Industria textil , 0.34 , 0.23 , 0.18 , 0.55 , 1.26 , 276.29 , 0.03 
+ Fuentes Fijas , Sonora , Estatal , Manejo de desechos y remediación , 0.02 , 0.02 , -   , 0.05 , 0.09 , -   , -   
+ Fuentes Fijas , Sonora , Estatal , Metálico , 6.08 , 4.39 , 0.27 , 3.76 , 5.15 , 87.97 , 0.13 
+ Fuentes Fijas , Sonora , Estatal , Mezclas químicas , -   , -   , -   , -   , -   , 10.26 , -   
+ Fuentes Fijas , Sonora , Estatal , Minerales no metálicos , 16.84 , 10.09 , 0.02 , 0.07 , 0.34 , 0.04 , -   
+ Fuentes Fijas , Sonora , Estatal , Otras Industrias , 0.02 , 0.01 , 0.07 , 0.16 , 0.41 , 0.00 , 0.01 
+ Fuentes Fijas , Sonora , Estatal , Papel y cartón  , 0.05 , 0.03 , 0.13 , 0.38 , 0.93 , 1.34 , 0.02 
+ Fuentes Fijas , Sonora , Estatal , Plástico y hule , 5.42 , 4.07 , 0.15 , 0.84 , 1.64 , 639.84 , 0.03 
+ Fuentes Fijas , Tabasco , Estatal , Alimentos y Bebidas ," 2,782.00 "," 1,587.62 ", 0.01 , 455.96 , 277.82 , 0.00 , 0.00 
+ Fuentes Fijas , Tabasco , Estatal , Derivados del petróleo y carbón , 0.20 , 0.03 , 0.46 , 1.36 , 3.89 , 0.02 , 0.11 
+ Fuentes Fijas , Tabasco , Estatal , Extracción/Beneficio minerales no metálicos , 0.01 , 0.01 , 0.01 , 0.02 , 0.19 , -   , 0.00 
+ Fuentes Fijas , Tabasco , Estatal , Mezclas químicas , 0.01 , 0.00 , 0.03 , 0.04 , 0.13 , -   , 0.00 
+ Fuentes Fijas , Tabasco , Estatal , Otras Industrias , 0.00 , 0.00 , -   , 0.02 , 0.04 , -   , -   
+ Fuentes Fijas , Tamaulipas , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 136.30 , 222.15 , 0.16 , 27.82 , 35.98 , 468.81 , 0.87 
+ Fuentes Fijas , Tamaulipas , Estatal , Alimentos y Bebidas ," 3,102.93 "," 1,772.47 ", 88.33 , 513.36 , 319.74 , 62.78 , 0.43 
+ Fuentes Fijas , Tamaulipas , Estatal , Extracción/Beneficio minerales no metálicos , 0.06 , 0.04 , 4.40 , 0.04 , 0.41 , -   , 0.01 
+ Fuentes Fijas , Tamaulipas , Estatal , Impresión , -   , -   , -   , -   , -   , 61.68 , -   
+ Fuentes Fijas , Tamaulipas , Estatal , Industria de la madera , 5.29 , 3.17 , 0.00 , 0.64 , 0.76 , 209.18 , 0.02 
+ Fuentes Fijas , Tamaulipas , Estatal , Industria textil , 46.25 , 30.12 , 812.57 , 8.83 , 97.15 , 0.49 , 1.41 
+ Fuentes Fijas , Tamaulipas , Estatal , Metálico , 16.13 , 10.87 , 0.95 , 89.94 , 154.72 , 201.67 , 0.53 
+ Fuentes Fijas , Tamaulipas , Estatal , Mezclas químicas , -   , -   , -   , -   , -   , 67.68 , -   
+ Fuentes Fijas , Tamaulipas , Estatal , Minerales no metálicos , 14.46 , 10.41 , 0.05 , 76.85 , 131.11 , 0.44 , 0.26 
+ Fuentes Fijas , Tamaulipas , Estatal ," Muebles, colchones y persianas ", 1.38 , 1.00 , 0.01 , 1.35 , 1.61 , 0.09 , 0.05 
+ Fuentes Fijas , Tamaulipas , Estatal , Otras Industrias , 0.02 , 0.01 , -   , -   , -   , 9.14 , -   
+ Fuentes Fijas , Tamaulipas , Estatal , Plástico y hule , 26.13 , 17.80 , 0.04 , 16.83 , 26.23 , 52.46 , 0.22 
+ Fuentes Fijas , Tlaxcala , Estatal , Alimentos y Bebidas , 0.97 , 0.96 , 0.14 , 10.65 , 4.24 , 0.69 , 0.42 
+ Fuentes Fijas , Tlaxcala , Estatal , Derivados del petróleo y carbón , -   , -   , -   , -   , 0.01 , -   , -   
+ Fuentes Fijas , Tlaxcala , Estatal , Industria textil , 7.81 , 5.15 , 143.02 , 2.95 , 14.48 , 0.18 , 0.26 
+ Fuentes Fijas , Tlaxcala , Estatal , Minerales no metálicos , 24.34 , 24.34 , 1.92 , 269.08 , 160.12 , 17.62 , 10.28 
+ Fuentes Fijas , Tlaxcala , Estatal , Otras Industrias , 0.03 , 0.02 , 0.04 , 0.23 , 0.48 , -   , 0.01 
+ Fuentes Fijas , Tlaxcala , Estatal , Papel y cartón  , 0.84 , 0.84 , -   , 8.97 , 15.75 , -   , -   
+ Fuentes Fijas , Veracruz de Ignacio de la Llave , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 0.05 , 0.05 , 0.02 , 0.53 , 0.70 , 0.03 , 0.02 
+ Fuentes Fijas , Veracruz de Ignacio de la Llave , Estatal , Alimentos y Bebidas ," 32,706.95 "," 18,555.36 "," 6,889.18 "," 5,345.94 "," 3,931.38 ", 9.96 , 13.50 
+ Fuentes Fijas , Veracruz de Ignacio de la Llave , Estatal , Almacenamiento de combustibles , 0.08 , 0.06 , 5.89 , 0.05 , 0.54 , 0.01 , 0.01 
+ Fuentes Fijas , Veracruz de Ignacio de la Llave , Estatal ," Cuero, piel y materiales sucedáneos ", 0.01 , 0.01 , 0.03 , 0.08 , 0.42 , 0.01 , 0.00 
+ Fuentes Fijas , Veracruz de Ignacio de la Llave , Estatal , Extracción/Beneficio minerales no metálicos , 166.01 , 90.51 , 620.72 , 3.76 , 118.10 , 0.80 , 0.53 
+ Fuentes Fijas , Veracruz de Ignacio de la Llave , Estatal , Manejo de desechos y remediación , 0.00 , 0.00 , 0.01 , 0.01 , 0.06 , 0.21 , 0.00 
+ Fuentes Fijas , Veracruz de Ignacio de la Llave , Estatal , Metálico , 0.27 , 0.20 , 0.45 , 1.84 , 5.02 , 36.24 , 0.10 
+ Fuentes Fijas , Veracruz de Ignacio de la Llave , Estatal , Mezclas químicas , 0.05 , 0.05 , 0.02 , 0.53 , 0.70 , 0.03 , 0.02 
+ Fuentes Fijas , Veracruz de Ignacio de la Llave , Estatal , Minerales no metálicos , 25.75 , 18.23 , 0.02 , 3.34 , 7.39 , 20.62 , 0.10 
+ Fuentes Fijas , Veracruz de Ignacio de la Llave , Estatal , Papel y cartón  , 0.67 , 0.61 , 0.07 , 4.49 , 5.48 , 0.29 , 0.17 
+ Fuentes Fijas , Veracruz de Ignacio de la Llave , Estatal , Plástico y hule , 0.01 , 0.00 , 0.08 , 0.07 , 0.27 , 27.03 , 0.01 
+ Fuentes Fijas , Yucatán , Estatal , Alimentos y Bebidas , 29.62 , 20.24 , 527.11 , 42.85 , 94.35 , 2.29 , 1.92 
+ Fuentes Fijas , Yucatán , Estatal , Derivados del petróleo y carbón , 0.00 , 0.00 , 0.23 , 0.02 , 0.02 , 0.00 , 0.00 
+ Fuentes Fijas , Yucatán , Estatal , Extracción/Beneficio minerales no metálicos , 23.64 , 14.23 , 210.59 , 4.00 , 13.06 , 0.01 , 0.04 
+ Fuentes Fijas , Yucatán , Estatal , Industria textil , 0.30 , 0.28 , 0.09 , 3.93 , 1.56 , 0.01 , 0.02 
+ Fuentes Fijas , Yucatán , Estatal , Manejo de desechos y remediación , 0.00 , 0.00 , -   , 0.02 , 0.04 , -   , -   
+ Fuentes Fijas , Yucatán , Estatal , Metálico , 0.25 , 0.10 , 1.69 , 1.64 , 3.15 , 34.72 , 0.01 
+ Fuentes Fijas , Yucatán , Estatal , Otras Industrias , 0.36 , 0.22 , 1.08 , 2.78 , 7.03 , 37.22 , 0.15 
+ Fuentes Fijas , Zacatecas , Estatal ," Accesorios, aparatos eléctricos y equipos de generación eléctrica ", 0.05 , 0.03 , 0.16 , 0.39 , 0.99 , 0.01 , 0.02 
+ Fuentes Fijas , Zacatecas , Estatal , Alimentos y Bebidas , 0.27 , 0.19 , 0.55 , 2.33 , 4.62 , 0.09 , 0.11 
+ Fuentes Fijas , Zacatecas , Estatal ," Cuero, piel y materiales sucedáneos ", 0.03 , 0.02 , 0.09 , 0.23 , 0.58 , 0.00 , 0.01 
+ Fuentes Fijas , Zacatecas , Estatal , Extracción/Beneficio minerales no metálicos , 0.05 , 0.04 , 0.15 , 0.20 , 0.69 , 0.01 , 0.02 
+ Fuentes Fijas , Zacatecas , Estatal , Industria textil , 0.04 , 0.02 , 0.11 , 0.28 , 0.70 , 0.00 , 0.02 
+ Fuentes Fijas , Zacatecas , Estatal , Metálico , 0.63 , 0.46 , 1.27 , 5.55 , 10.85 , 0.21 , 0.27 
+ Fuentes Fijas , Zacatecas , Estatal , Mezclas químicas , 0.05 , 0.05 , 0.02 , 0.53 , 0.70 , 0.03 , 0.02 
+ Fuentes Fijas , Zacatecas , Estatal , Minerales no metálicos , 0.91 , 0.53 , 0.11 , 1.23 , 1.81 , 0.07 , 0.05 
+ Fuentes Fijas , Zacatecas , Estatal , Otras Industrias , 0.05 , 0.05 , 0.02 , 0.53 , 0.70 , 0.03 , 0.02 
+ Fuentes Fijas , Zacatecas , Estatal , Plástico y hule , 0.06 , 0.03 , 0.18 , 0.44 , 1.12 , 0.01 , 0.02 
+,,,,,,,,,,
+ Notas: ,,,,,,,,,,
+ Cantidades en toneladas anuales. ,,,,,,,,,,
+" Si se muestran espacios vacíos en la posición de cifras, representan valores no reportados o nulos. ",,,,,,,,,,
+ Datos definitivos Inventario Nacional de Emisiones de México de Contaminantes Criterio año base 2018. ,,,,,,,,,,

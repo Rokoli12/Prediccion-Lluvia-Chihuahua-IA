@@ -1,0 +1,20 @@
+Funcionamiento del Sistema de Integración Climática.
+
+El programa está diseñado para automatizar la consolidación de datos meteorológicos del estado de Chihuahua, 
+transformando archivos de distintas fuentes en un dataset estructurado para el análisis predictivo 
+de precipitaciones.
+
+Su operación se divide en tres fases principales:
+
+Georreferenciación (KMZ): Extrae las coordenadas geográficas (latitud y longitud) desde el archivo de estaciones de CONAGUA. 
+Esto permite asignar una ubicación espacial exacta a cada registro de temperatura y lluvia.
+
+Extracción Multiformato (TXT y CSV):  En los archivos TXT, el script localiza la fila de "Normales Climatológicas"
+ y extrae los promedios mensuales mediante filtros de texto.
+
+En los CSV, estandariza las columnas y calcula los promedios de temperatura y precipitación, 
+asegurando que todos los datos tengan el mismo formato.
+
+Consolidación y Clasificación: El programa vincula cada medición con su estación 
+correspondiente y la etiqueta bajo la categoría de "objeto" (como unidad de medición física).
+ Finalmente, genera un archivo CSV único que incluye variables adicionales como la radiación solar, dejando los datos listos para ser procesados por un modelo predictivo.

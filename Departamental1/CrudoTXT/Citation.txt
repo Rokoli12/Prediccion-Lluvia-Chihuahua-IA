@@ -1,0 +1,18 @@
+Al descargar y usar estos datos, usted acepta citar el siguiente artículo:
+
+Cuervo-Robayo AP, Ureta C, Gómez-Albores MA, Meneses-Mosquera AK, Téllez-Valdés
+O, Martínez-Meyer E (2020) One hundred years of climate change in Mexico. PLoS ONE 15(7):
+e0209808. https://doi.org/10.1371/journal.pone.0209808
+
+En el artículo podrá encontrar información sobre los métodos usados para generar las 
+superficies climáticas.
+
+-----------
+By downloading and using the data you agree to cite the following article: 
+
+Cuervo-Robayo AP, Ureta C, Gómez-Albores MA, Meneses-Mosquera AK, Téllez-Valdés
+O, Martínez-Meyer E (2020) One hundred years of climate change in Mexico. PLoS ONE 15(7):
+e0209808. https://doi.org/10.1371/journal.pone.0209808
+
+In the article you will find information about methods used to generate the
+climatic surfaces.
